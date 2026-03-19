@@ -5,3 +5,4 @@ pydantic
 pdfplumber
 scikit-learn
 numpy
+rapidfuzz
