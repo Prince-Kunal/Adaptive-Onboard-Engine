@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+.env
+.DS_Store
+logs/
+.vscode/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
